@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="120dp"
+    android:viewportWidth="160"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#FFF7ED"
+        android:pathData="M0,0h160v120h-160z" />
+    <path
+        android:fillColor="#FFEDD5"
+        android:pathData="M80,18a42,42 0 1,1 0,84a42,42 0 1,1 0,-84z" />
+    <!-- Bolsa de botanas -->
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M58,34l6,-4h32l6,4l-3,52l-5,4H66l-5,-4L58,34z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,45c9,0 16,6 16,13s-7,13 -16,13s-16,-6 -16,-13S71,45 80,45z" />
+    <path
+        android:fillColor="#059669"
+        android:pathData="M73,56h14v5h-14z" />
+</vector>

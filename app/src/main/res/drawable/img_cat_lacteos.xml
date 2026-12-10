@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="120dp"
+    android:viewportWidth="160"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#EFF6FF"
+        android:pathData="M0,0h160v120h-160z" />
+    <path
+        android:fillColor="#DBEAFE"
+        android:pathData="M80,18a42,42 0 1,1 0,84a42,42 0 1,1 0,-84z" />
+    <!-- Cartón de leche / lácteo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#059669"
+        android:strokeWidth="3"
+        android:pathData="M62,44l8,-12h20l8,12v44c0,2.2 -1.8,4 -4,4H66c-2.2,0 -4,-1.8 -4,-4V44z" />
+    <path
+        android:fillColor="#059669"
+        android:pathData="M62,56h36v16h-36z" />
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M75,26h10v6h-10z" />
+</vector>

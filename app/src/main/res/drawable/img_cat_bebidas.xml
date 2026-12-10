@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="120dp"
+    android:viewportWidth="160"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#ECFDF5"
+        android:pathData="M0,0h160v120h-160z" />
+    <path
+        android:fillColor="#D1FAE5"
+        android:pathData="M80,18a42,42 0 1,1 0,84a42,42 0 1,1 0,-84z" />
+    <!-- Botella / bebida estilizada -->
+    <path
+        android:fillColor="#059669"
+        android:pathData="M74,28h12v8l5,8v42c0,3.3 -2.7,6 -6,6H75c-3.3,0 -6,-2.7 -6,-6V44l5,-8V28z" />
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M69,52h22v14h-22z" />
+    <path
+        android:fillColor="#047857"
+        android:pathData="M72,24h16v5h-16z" />
+</vector>

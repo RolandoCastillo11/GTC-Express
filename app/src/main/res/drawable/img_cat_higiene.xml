@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="120dp"
+    android:viewportWidth="160"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#F0FDF4"
+        android:pathData="M0,0h160v120h-160z" />
+    <path
+        android:fillColor="#DCFCE7"
+        android:pathData="M80,18a42,42 0 1,1 0,84a42,42 0 1,1 0,-84z" />
+    <!-- Dispensador / higiene -->
+    <path
+        android:fillColor="#059669"
+        android:pathData="M64,44h32v42c0,3.3 -2.7,6 -6,6H70c-3.3,0 -6,-2.7 -6,-6V44z" />
+    <path
+        android:fillColor="#047857"
+        android:pathData="M76,34h8v10h-8z" />
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M70,30h24v5h-24z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,55l-7,11c0,4 3.1,7 7,7s7,-3 7,-7L80,55z" />
+</vector>
